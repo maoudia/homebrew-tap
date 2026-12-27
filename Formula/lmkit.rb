@@ -7,8 +7,8 @@ class Lmkit < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/maoudia/litertlm-tools/releases/download/v0.8.0/lmkit-aarch64-apple-darwin"
-      sha256 "b68ccaa090dc20986164de9fa15acaea2d572080eb5bb56550b8d3360ac9bd59"
+      url "https://github.com/maoudia/litertlm-tools/releases/download/v0.9.0/lmkit-aarch64-apple-darwin"
+      sha256 "169c5a0e76b6aa8593d0be6d49ca971b512588223138c45fcaf13706e41a8db0"
     end
   end
 
@@ -16,8 +16,8 @@ class Lmkit < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/maoudia/litertlm-tools/releases/download/v0.8.0/lmkit-x86_64-unknown-linux-gnu"
-      sha256 "e727fc640a8f012f3d3d21a425654bfab0b400eecce00adf462a5ee6c27fef9d"
+      url "https://github.com/maoudia/litertlm-tools/releases/download/v0.9.0/lmkit-x86_64-unknown-linux-gnu"
+      sha256 "be39bbeb4e95295e512e1e829b071c48ac09a2ebe4dfc220c785d53032f561e5"
     end
   end
 

@@ -1,6 +1,6 @@
 cask "lmkit-studio" do
-  version "0.8.0"
-  sha256 "528e24257b6a9f4e43a64ab60be8d808ec5266913ed977ca3503e88fafbfe109"
+  version "0.9.0"
+  sha256 "1e51c5706240e8a67f53a66ec37926ee9f0daea11d5665e0281298dc565dcdd3"
 
   url "https://github.com/maoudia/litertlm-tools/releases/download/v#{version}/lmkit-studio-aarch64-apple-darwin.tar.gz"
   name "LMKit Studio"
